@@ -1,0 +1,79 @@
+
+* {
+    box-sizing: border-box;
+}
+
+
+
+.login-row {
+    min-height: 100vh;
+}
+
+
+.left-img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+
+
+.login-box {
+    width: 100%;
+    max-width: 360px;
+}
+
+
+
+.brand-title {
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #333;
+}
+
+
+.role-btn {
+    border-radius: 999px;
+    background: linear-gradient(135deg, #d3968c, #b36c80);
+    color: #333;
+    font-weight: 600;
+    padding: 8px 16px;
+    border: none;
+}
+
+/* Week 4 Slayt 20: Aktif buton için linear-gradient geçişi */
+.role-btn.active {
+    background: linear-gradient(135deg, #839958, #0a3323);
+    color: #f7f6e4;
+}
+
+.custom-input {
+    padding: 12px;
+    border-radius: 8px;
+
+
+    border: 1px solid #f7f6e4;
+}
+
+
+
+.submit-btn   {
+    background-color: #f7f4d5;
+    color: #222;
+    font-weight: 600;
+    padding: 10px 36px;
+    
+    border-radius: 8px; 
+
+}
+
+.signup-link {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+
+.login-side {
+    background: linear-gradient(180deg, #98d7ea 0%, #d08e84 100%);
+}
